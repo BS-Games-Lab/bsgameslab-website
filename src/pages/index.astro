@@ -92,6 +92,13 @@ const year = new Date().getFullYear();
       </a>
     </section>
 
+    <section id="about" class="about container" aria-labelledby="about-title" data-reveal>
+      <h2 id="about-title">BS stands for Beyond Screen.</h2>
+      <p>
+        We create games that spark curiosity, offer something to learn, and stay with you beyond the screen.
+      </p>
+    </section>
+
     <section id="games" class="lab" aria-labelledby="lab-title">
       <div class="container">
         <div class="lab__head">
@@ -512,6 +519,27 @@ const year = new Date().getFullYear();
     inset: 0;
     background: var(--cream);
     animation: scroll-line 2.2s var(--ease-in-out) infinite;
+  }
+
+  /* ---------------- About ---------------- */
+  .about {
+    padding-block: clamp(2rem, 5vw, 4rem);
+    text-align: center;
+  }
+
+  .about h2 {
+    margin: 0 0 0.75rem;
+    font-size: clamp(1.5rem, 1.1rem + 1.5vw, 2.5rem);
+    line-height: 1.15;
+    letter-spacing: -0.03em;
+    text-wrap: balance;
+  }
+
+  .about p {
+    max-width: 58ch;
+    margin: 0 auto;
+    color: var(--cream-dim);
+    text-wrap: pretty;
   }
 
   /* ---------------- Games ---------------- */
