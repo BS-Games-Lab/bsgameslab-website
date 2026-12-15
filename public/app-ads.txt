@@ -1,7 +1,6 @@
 ownerdomain=bsgameslab.space
 
 # Direct sellers
-ironsrc.com, 675331, DIRECT
 google.com, pub-6134888763178727, DIRECT, f08c47fec0942fa0
 unity.com, 142187765, DIRECT, 96cabb5fbdde37a7
 facebook.com, 1106651351369021, DIRECT, c3e20eee3f780d68
