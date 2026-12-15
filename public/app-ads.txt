@@ -1,8 +1,13 @@
 ownerdomain=bsgameslab.space
+
+# Direct sellers
 ironsrc.com, 675331, DIRECT
 google.com, pub-6134888763178727, DIRECT, f08c47fec0942fa0
-spinx.biz, 1373698903, RESELLER, 9f2711e9aaa9f992
 unity.com, 142187765, DIRECT, 96cabb5fbdde37a7
+facebook.com, 1106651351369021, DIRECT, c3e20eee3f780d68
+
+# Unity Ads authorized resellers
+spinx.biz, 1373698903, RESELLER, 9f2711e9aaa9f992
 vidoomy.com, 8953515, RESELLER
 copper6.com, 766114, RESELLER
 indexexchange.com, 214183, RESELLER, 50b1c356f2c5c8fc
@@ -140,6 +145,7 @@ freewheel.tv, 741650, RESELLER
 lunamedia.io, 2fdb16a1-5025-4c41-9b17-e01e47ebc8b4, RESELLER, 524ecb396915caaf
 stroeer.com, 17379, RESELLER
 undertone.com, 4108, RESELLER
+undertone.com, 4325, RESELLER
 bid-matrix.com, f2c71a45ea149366, RESELLER
 bold-win.com, 1189, RESELLER, 71746737d0bab951
 bold-win.com, 1013, RESELLER, 71746737d0bab951
